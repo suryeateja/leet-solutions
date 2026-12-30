@@ -1,0 +1,8 @@
+//find minimum in rotated sorted array
+class Solution {
+    public int findMin(int[] nums) {
+        Arrays.sort(nums);
+        return nums[0];
+    }
+}
+//we can use the above sol when there is no mention of time complexity 
